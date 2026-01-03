@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ts Academy test</title>
+    <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 40px;
+    }
+
+    h3 {
+      text-align: justify;
+      margin-bottom: 20px;
+    }
+
+    table {
+      width: 1000px;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      border: 1px solid #000;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+    
+  <header>
+  <img src="image/logoone.jpeg" alt="logo" width="150" height="80">
+  </header>
+  <hr>
+  <main>
+  <section class="hero-section">
+   <h1>Remzydex Company Welcome to my site</h1>
+    <p>Your trusted partner for efficient and reliable delivery services.</p>
+    <button>Call Us</button> <button>Contact Us</button>
+    <hr>
+  </section>
+    <section class="services">
+      <h2>Reliable Delivery Services</h2>
+      <p>Our services are designed to meet your delivery needs with speed, security, and reliability.</p>
+      <div>
+        <iframe width="700" height="500" src="https://www.youtube.com/embed/PTXvuzFLYxE" 
+        title="You Grow, We Deliver | Amazon Shipping" 
+        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+        </iframe>
+      </div>
+      </section>
+      <hr>
+      <section class="image-sec">
+        <h2>Our Delivery Network</h2>
+        <p>Our services cover a wide range of delivery options across local, inter-state, and international markets.</p>
+        <div>
+            <img src="image/download (24).jpeg" alt="image of delivery network">
+        </div>
+        <hr>
+      </section>
+      <section id="table">
+
+      <h3>Logistics service</h3>
+      <span>Remzy logistices (data provided by Remzydex)</span>
+
+
+<table>
+  <tr>
+    <th colspan="2"></th>
+    <th>Service Name</th>
+    <th>Weight Limit (kg)</th>
+    <th>Delivery Range (km)</th>
+    <th>Cost (₦)</th>
+    <th>Delivery Time (hrs)</th>
+  </tr>
+
+  <!-- Local Deliveries -->
+  <tr>
+    <td rowspan="4"><strong>Local<br>Deliveries</strong></td>
+    <td></td>
+    <td>Same-Day Express</td>
+    <td>10</td>
+    <td>50</td>
+    <td>15,000</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Standard Local</td>
+    <td>20</td>
+    <td>100</td>
+    <td>10,000</td>
+    <td>24</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Economy Local</td>
+    <td>30</td>
+    <td>150</td>
+    <td>7,000</td>
+    <td>48</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Bulk Local</td>
+    <td>100</td>
+    <td>200</td>
+    <td>25,000</td>
+    <td>72</td>
+  </tr>
+
+  <!-- Inter-State Deliveries -->
+  <tr>
+    <td rowspan="4"><strong>Inter-State<br>Deliveries</strong></td>
+    <td rowspan="2"><strong>Express</strong></td>
+    <td>Next-Day Express</td>
+    <td>15</td>
+    <td>500</td>
+    <td>35,000</td>
+    <td>24</td>
+  </tr>
+  <tr>
+    <td>Priority Cargo</td>
+    <td>25</td>
+    <td>700</td>
+    <td>45,000</td>
+    <td>36</td>
+  </tr>
+  <tr>
+    <td rowspan="2"><strong>Standard</strong></td>
+    <td>Regular Cargo</td>
+    <td>50</td>
+    <td>1,000</td>
+    <td>30,000</td>
+    <td>72</td>
+  </tr>
+  <tr>
+    <td>Economy Cargo</td>
+    <td>80</td>
+    <td>1,200</td>
+    <td>20,000</td>
+    <td>96</td>
+  </tr>
+
+  <!-- International -->
+  <tr>
+    <td colspan="2"><strong>International Shipping</strong></td>
+    <td>Overseas Freight</td>
+    <td>200</td>
+    <td>5,000+</td>
+    <td>120,000</td>
+    <td>120</td>
+  </tr>
+</table>
+
+      <hr>
+    </section>
+
+    <form>
+      <h2>Contact Form</h2>
+      <p>Fill out the form below to get in touch with us.</p>
+
+      <label for="name">Fullname*</label>
+      <input type="text" id="name" placeholder="FUllname" /><br>
+
+      <label for="email">Email*</label>
+      <input type="email" id="email" placeholder="example@gmail.com" /><br>
+      <label for="country">city</label>
+      <input type="text" id="country" placeholder="Uyo" /><br>
+      <label for="Phone">phone number</label>
+      <input type="tel" id="Phone" placeholder="Please insert your phone number" /><br>
+      <label for="text">Message</label>
+      <textarea id="text" maxlength="100"></textarea><br><br>
+
+      <label>How should we contact you?</label><br>
+      <input type="radio" id="phone" name="contact" value="phone">
+        <label for="phone">Phone</label>
+        <input type="radio" id="email" name="contact" value="email">
+        <label for="email">Email</label>
+        <input type="radio" id="both" name="contact" value="both">
+        <label for="both">Both</label><br><br>
+      <label>How did you hear about us?</label><br>
+      <input type="checkbox" id="friend" name="friend" value="friend">
+      <label for="friend">Friends</label><br>
+        <input type="checkbox" id="social" name="social" value="social">
+        <label for="social">Social Media</label><br>
+        <input type="checkbox" id="advertisement" name="advertisement" value="advertisement">
+        <label for="advertisement">Advertisement</label><br>
+
+      <button type="submit" style="margin-top:1rem;padding:.75rem 1.5rem;background:#1e3a8a;color:white;border:none;border-radius:4px;">
+        Submit
+      </button>
+    </form>
+    <hr>
+    <section class="contact-info">
+      <h2>About Us</h2>
+      <p>Email: johnsontom@gmail.com</p>
+      <p>Phone: +2347040393455</p>
+      <p>Instagram: @johnsontom</p>
+    </section>
+
+  </main><hr>
+
+  <footer>
+    About crapydex | How It Works | Services | Partnership | Business Solutions | TS Academy<br/>
+    &copy; crapydex. All rights reserved.
+    
+    <P>privacy policy | Terms of Service | Cookie Settings | Help
+    </P>
+  </footer>
+
+</body>
+</html>
